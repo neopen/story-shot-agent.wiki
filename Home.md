@@ -1,1 +1,1 @@
-Welcome to the video-shot-agent wiki!
+Welcome to the story-shot-agent wiki!
